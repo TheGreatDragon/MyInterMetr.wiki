@@ -85,6 +85,14 @@ The last setting allows you to show that you have a limited Internet.
 
 ![](https://github.com/TheGreatDragon/Dragon/blob/master/limitset.PNG)
 
+When this option is selected, when the show traffic option is enabled, a window will appear at the bottom of the window, which will be filled in as the Internet traffic is used. When the **total traffic** is below 75% of the limit, the bar will be green.   
+![](https://github.com/TheGreatDragon/DragonFiles/blob/master/normaltrafic.PNG)   
+When the **total traffic** is below 90% of the limit, the bar will be yellow.  
+![](https://github.com/TheGreatDragon/DragonFiles/blob/master/warningtrafic.PNG)   
+When the **total traffic** is above 90% of the limit, the bar will be red.   
+![](https://github.com/TheGreatDragon/DragonFiles/blob/master/eroortrafic.PNG)   
+By the way the band is filled and what color it is, you can judge how much Internet traffic you still have available.
+
 If you select this option, you can select the day in which the payment period begin  
 ![](https://github.com/TheGreatDragon/Dragon/blob/master/startdayset.PNG), as well as the limit of your traffic (in gigabytes).![](https://github.com/TheGreatDragon/Dragon/blob/master/limittrafset.PNG)
 
